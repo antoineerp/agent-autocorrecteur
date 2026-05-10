@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Nested standalone repo (its own origin: github.com/antoineerp/constructor-v13)
+constructor-v13/
